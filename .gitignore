@@ -1,0 +1,15 @@
+# Ignore Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore SQLite local database state
+*.db
+*.sqlite
+*.sqlite3
+
+# Ignore virtual environments
+venv/
+.venv/
+env/
+.env
